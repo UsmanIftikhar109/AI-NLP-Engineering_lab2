@@ -1,0 +1,14 @@
+[project]
+name = "ai-nlp-engineering"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.14"
+dependencies = [
+    "ollama>=0.6.1",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "pandas>=2.0.0",
+    "seaborn>=0.13.2",
+    "scikit-learn>=1.8.0",
+]
